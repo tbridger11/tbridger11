@@ -28,7 +28,17 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 `Python` `Stable-Baselines3` `Optuna`
 
-### [Chest Reader](https://github.com/tbridger11/misc/tree/main/chest-reader)
+### Minecraft Tools: Chest Reader + Blocky Overlays
+
+**Two projects that work together.** In the demo below, Chest Reader reads a materials list snipped from a video, and Blocky Overlays shows it as a farm list on top of the game.
+
+<p align="center">
+  <img src="images/blocky-overlays.gif" alt="Snipping a materials list from an iron farm video, which fills in the farm list overlay" width="560">
+</p>
+
+<p align="center"><sub>Custom-made scene, not Mojang's artwork. Unofficial, and not associated with Mojang or Microsoft.</sub></p>
+
+#### [Chest Reader](https://github.com/tbridger11/misc/tree/main/chest-reader)
 
 **Takes a screenshot of a Minecraft chest and names every item in it.** It's a machine learning classifier that runs on your own computer, with no graphics card needed.
 
@@ -38,15 +48,9 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 `Python` `OpenCV`
 
-### [Blocky Overlays](https://github.com/tbridger11/misc/tree/main/rainmeter/blocky-overlays)
+#### [Blocky Overlays](https://github.com/tbridger11/misc/tree/main/rainmeter/blocky-overlays)
 
 **Keeps a timer, farm shopping list and Spotify controls on top of Minecraft.** I made it because I wanted to see how long I'd been playing, and what I still needed for my iron farm, without leaving the game.
-
-<p align="center">
-  <img src="images/blocky-overlays.gif" alt="Snipping a materials list from an iron farm video, which fills in the farm list overlay" width="560">
-</p>
-
-<p align="center"><sub>Custom-made scene, not Mojang's artwork. Unofficial, and not associated with Mojang or Microsoft.</sub></p>
 
 - Snip the materials list from a YouTube tutorial and Chest Reader fills in the farm list, so there's no pausing to copy it down
 - Tick things off or count them up as you gather them
