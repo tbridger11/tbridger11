@@ -4,7 +4,7 @@
 
 Hi, I'm Toby, a final-year Computer Science student at the University of Greenwich. I'm most interested in cyber security and security operations. In my own time, I train and build my own AI models, pushing the boundaries of what they can do through random personal projects. I also make small tools when something annoys me enough to fix it.
 
-**I'm looking for junior cyber security roles.**
+**I'm looking for junior cyber security and AI/ML roles.**
 
 ## Projects
 
