@@ -2,7 +2,7 @@
   <img src="images/banner.png" alt="Toby Bridger: cyber security, AI and useful tools. Pixel art of a wifi router in front of a glowing hooded figure" width="100%">
 </p>
 
-Hi, I'm Toby, a final-year Computer Science student at the University of Greenwich. I'm most interested in cyber security and security operations, and I like building things with AI. I also make small tools when something annoys me enough to fix it.
+Hi, I'm Toby, a final-year Computer Science student at the University of Greenwich. I'm most interested in cyber security and security operations. In my own time, I like pushing the boundaries of what AI can do through random personal projects, and making small tools when something annoys me enough to fix it.
 
 **I'm looking for junior cyber security roles.**
 
