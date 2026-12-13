@@ -12,8 +12,13 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 **Can an AI agent trained on small grids cope with bigger ones it has never seen?** I trained reinforcement learning agents on fixed and mixed grid sizes, then tested each one on six sizes up to 40x40.
 
-- At 250,000 training steps, the tuned agent trained on mixed sizes did best, with an average success rate of 86%
-- Results are averaged over three training seeds, so one lucky run couldn't decide it
+<p align="center">
+  <img src="images/minigrid-results.svg" alt="Bar chart of average success rate across six grid sizes. Mixed sizes, tuned: 86%. 10x10 only: 82%. 15x15 only, tuned: 79%. 15x15 only: 78%. Mixed, harder sizes more often: 76%. Mixed sizes: 75%. 5x5 only: 74%. Random moves with no training: 60%. 20x20 only: 44%" width="640">
+</p>
+
+- The tuned agent trained on mixed sizes did best, at 86%. Without tuning it only managed 75%, so tuning made a big difference
+- Training only on big grids backfired. The 20x20 agent did worse than moving at random
+- Every agent had 250,000 training steps, and results are averaged over three seeds so one lucky run couldn't decide it
 - University coursework, marked 72/100
 
 `Python` `Stable-Baselines3` `Optuna`
@@ -30,7 +35,17 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 ### [Blocky Overlays](https://github.com/tbridger11/misc/tree/main/rainmeter/blocky-overlays)
 
-**Timer, shopping list and Spotify controls that sit on top of the game.** Chest Reader fills in the shopping list for you.
+**Keeps a timer, farm shopping list and Spotify controls on top of Minecraft.** I made it because I wanted to see how long I'd been playing, and what I still needed for my iron farm, without leaving the game.
+
+<p align="center">
+  <img src="images/blocky-overlays.gif" alt="Snipping a materials list from an iron farm video, which fills in the farm list overlay" width="560">
+</p>
+
+<p align="center"><sub>Custom-made scene, not Mojang's artwork. Unofficial, and not associated with Mojang or Microsoft.</sub></p>
+
+- Snip the materials list from a YouTube tutorial and Chest Reader fills in the farm list, so there's no pausing to copy it down
+- Tick things off or count them up as you gather them
+- Overlays move out of each other's way when you drag them
 
 `Lua` `C#` `Rainmeter`
 

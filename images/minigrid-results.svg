@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 438" font-family="Segoe UI,-apple-system,Helvetica,Arial,sans-serif">
+<rect width="800" height="438" rx="10" fill="#060f34"/>
+<text x="28" y="42" font-size="21" font-weight="600" fill="#e8f0ff">Training on mixed sizes worked best, once tuned</text>
+<text x="28" y="68" font-size="15" fill="#a0b0d4">Average success rate across six grid sizes, from 5x5 to 40x40</text>
+<line x1="270.0" x2="270.0" y1="98" y2="400" stroke="#1b2754"/><text x="270.0" y="420" font-size="13" fill="#a0b0d4" text-anchor="middle">0%</text>
+<line x1="387.5" x2="387.5" y1="98" y2="400" stroke="#1b2754"/><text x="387.5" y="420" font-size="13" fill="#a0b0d4" text-anchor="middle">25%</text>
+<line x1="505.0" x2="505.0" y1="98" y2="400" stroke="#1b2754"/><text x="505.0" y="420" font-size="13" fill="#a0b0d4" text-anchor="middle">50%</text>
+<line x1="622.5" x2="622.5" y1="98" y2="400" stroke="#1b2754"/><text x="622.5" y="420" font-size="13" fill="#a0b0d4" text-anchor="middle">75%</text>
+<line x1="740.0" x2="740.0" y1="98" y2="400" stroke="#1b2754"/><text x="740.0" y="420" font-size="13" fill="#a0b0d4" text-anchor="middle">100%</text>
+<text x="258" y="122.0" font-size="15" fill="#e8f0ff" text-anchor="end" font-weight="600">Mixed sizes, tuned</text><path d="M270 108H670.8q4 0 4 4v10q0 4 -4 4H270z" fill="#14d8c0"/><text x="682.8" y="122.0" font-size="15" fill="#e8f0ff" font-weight="600">86%</text>
+<text x="258" y="154.0" font-size="15" fill="#c3cee8" text-anchor="end">10x10 only</text><path d="M270 140H653.4q4 0 4 4v10q0 4 -4 4H270z" fill="#3f68c8"/><text x="665.4" y="154.0" font-size="15" fill="#c3cee8">82%</text>
+<text x="258" y="186.0" font-size="15" fill="#c3cee8" text-anchor="end">15x15 only, tuned</text><path d="M270 172H637.4q4 0 4 4v10q0 4 -4 4H270z" fill="#3f68c8"/><text x="649.4" y="186.0" font-size="15" fill="#c3cee8">79%</text>
+<text x="258" y="218.0" font-size="15" fill="#c3cee8" text-anchor="end">15x15 only</text><path d="M270 204H634.3q4 0 4 4v10q0 4 -4 4H270z" fill="#3f68c8"/><text x="646.3" y="218.0" font-size="15" fill="#c3cee8">78%</text>
+<text x="258" y="250.0" font-size="15" fill="#c3cee8" text-anchor="end">Mixed, harder sizes more often</text><path d="M270 236H621.3q4 0 4 4v10q0 4 -4 4H270z" fill="#3f68c8"/><text x="633.3" y="250.0" font-size="15" fill="#c3cee8">76%</text>
+<text x="258" y="282.0" font-size="15" fill="#c3cee8" text-anchor="end">Mixed sizes</text><path d="M270 268H617.8q4 0 4 4v10q0 4 -4 4H270z" fill="#3f68c8"/><text x="629.8" y="282.0" font-size="15" fill="#c3cee8">75%</text>
+<text x="258" y="314.0" font-size="15" fill="#c3cee8" text-anchor="end">5x5 only</text><path d="M270 300H613.9q4 0 4 4v10q0 4 -4 4H270z" fill="#3f68c8"/><text x="625.9" y="314.0" font-size="15" fill="#c3cee8">74%</text>
+<text x="258" y="346.0" font-size="15" fill="#c3cee8" text-anchor="end">Random moves, no training</text><path d="M270 332H549.6q4 0 4 4v10q0 4 -4 4H270z" fill="#56618a"/><text x="561.6" y="346.0" font-size="15" fill="#c3cee8">60%</text>
+<text x="258" y="378.0" font-size="15" fill="#c3cee8" text-anchor="end">20x20 only</text><path d="M270 364H475.1q4 0 4 4v10q0 4 -4 4H270z" fill="#3f68c8"/><text x="487.1" y="378.0" font-size="15" fill="#c3cee8">44%</text>
+</svg>
