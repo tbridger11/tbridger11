@@ -8,7 +8,7 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 ## Projects
 
-### [MiniGrid Generalisation](https://github.com/tbridger11/COMP1818_Project)
+### [MiniGrid Generalisation](https://github.com/tbridger11/uni-projects/tree/main/comp1818-minigrid)
 
 **Can an AI agent trained on small grids cope with bigger ones it has never seen?** I trained reinforcement learning agents on fixed and mixed grid sizes, then tested each one on six sizes up to 40x40.
 
@@ -24,7 +24,7 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 - Averaged over all six sizes, the tuned agent trained on mixed sizes did best at 250,000 steps, with 86% success. Without tuning it managed 75%
 - On the two sizes no agent had trained on, it scored 73% and 61%, about level with the best fixed-size agents
 - Training only on 20x20 grids was unreliable. One run averaged 78% and another just 5%, which a single run would have hidden
-- University coursework, marked 72/100. The report isn't public, so it can't be copied, but I'm happy to share it with employers.
+- University coursework, marked 72/100. You can [read the full report](https://github.com/tbridger11/uni-projects/blob/main/comp1818-minigrid/Toby_Bridger_COMP1818_Report.pdf)
 
 `Python` `Stable-Baselines3` `Optuna`
 
