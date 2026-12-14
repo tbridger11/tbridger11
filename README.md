@@ -13,13 +13,10 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 **Can an AI agent trained on small grids cope with bigger ones it has never seen?** I trained reinforcement learning agents on fixed and mixed grid sizes, then tested each one on six sizes up to 40x40.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/minigrid-table-dark.png">
-    <img src="images/minigrid-table-light.png" alt="Results table: success rate for eight trained agents and two random ones on grids from 5x5 to 40x40. Average across all sizes: mixed sizes, Optuna-tuned 86.1%, fixed 10x10 82.4%, fixed 15x15 Optuna-tuned 79.0%, fixed 15x15 78.4%, mixed sizes PLR-inspired 75.6%, mixed sizes 74.8%, fixed 5x5 74.0%, fixed 20x20 44.5%, random navigation 60.3%, random action 34.4%" width="100%">
-  </picture>
+  <img src="images/minigrid-heatmap.svg" alt="Heatmap of success rates for eight trained agents and two random ones on grids from 5x5 to 40x40. Average across all sizes: mixed sizes tuned 86%, 10x10 only 82%, 15x15 only tuned 79%, 15x15 only 78%, mixed sizes PLR-inspired 76%, mixed sizes 75%, 5x5 only 74%, 20x20 only 44%, random navigation 60%, random action 34%" width="100%">
 </p>
 
-<p align="center"><sub>Success rate (%) after 250,000 training steps, as mean ± standard deviation over three seeds. Best in each column in bold.</sub></p>
+<p align="center"><sub>Averages of three training runs. The <a href="https://github.com/tbridger11/uni-projects/tree/main/comp1818-minigrid#results">project page</a> has the full table, with standard deviations.</sub></p>
 
 - Averaged over all six sizes, the tuned agent trained on mixed sizes did best at 250,000 steps, with 86% success. Without tuning it managed 75%
 - On the two sizes no agent had trained on, it scored 73% and 61%, about level with the best fixed-size agents
