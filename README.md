@@ -25,6 +25,22 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 `Python` `Stable-Baselines3` `Optuna`
 
+### [Block Sandbox](https://github.com/tbridger11/block-sandbox)
+
+**Describe a build to any AI chat and explore it in 3D in your browser.** It works with free chats, and there's nothing to install, no account and no API key.
+
+<p align="center">
+  <img src="images/block-sandbox.gif" alt="Flying past a mountain temple and a giant treehouse made of blocks, then a cabin with its materials list, a temple rising layer by layer, and lanterns at night" width="560">
+</p>
+
+<p align="center"><sub>All textures are original and drawn by code. Unofficial, and not associated with Mojang or Microsoft.</sub></p>
+
+- Every build gets a video tour, a layer-by-layer view, and a materials list for each part
+- AI answers are treated as untrusted: they're plain data, checked and size-limited before anything is built
+- The page can't contact any server, so your ideas stay in your browser
+
+`JavaScript` `WebGL`
+
 ### Minecraft Tools: Chest Reader + Blocky Overlays
 
 **Two projects that work together.** In the demo below, Chest Reader reads a materials list snipped from a video, and Blocky Overlays shows it as a farm list on top of the game.
