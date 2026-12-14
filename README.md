@@ -6,7 +6,9 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 **I'm looking for junior cyber security and AI/ML roles.**
 
-📫 [tbridger11ongithub@gmail.com](mailto:tbridger11ongithub@gmail.com) · 💙 [Sponsor my work](https://github.com/sponsors/tbridger11)
+📫 **Questions, bugs or need help with a project?** Contact me at [tbridger11ongithub@gmail.com](mailto:tbridger11ongithub@gmail.com)
+
+💙 [Sponsor my work](https://github.com/sponsors/tbridger11)
 
 ## Projects
 
