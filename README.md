@@ -76,4 +76,6 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 - **Languages:** Python, Lua, C#, PowerShell
 - **AI and machine learning:** Stable-Baselines3, Gymnasium, Optuna, OpenCV
 
+💙 Like my work? [Support me on GitHub Sponsors](https://github.com/sponsors/tbridger11).
+
 <p align="center"><sub>Smaller experiments live in <a href="https://github.com/tbridger11/misc">misc</a>.</sub></p>
