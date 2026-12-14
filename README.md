@@ -31,7 +31,7 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 ### [Block Sandbox](https://github.com/tbridger11/block-sandbox)
 
-**Describe a build to any AI chat and explore it in 3D in your browser.** It works with free chats, and there's nothing to install, no account and no API key.
+**Describe a build to any AI chat and explore it in 3D in your browser.** It works with free chats, and there's nothing to install, no account and no API key. **[▶ Try it live](https://tbridger11.github.io/block-sandbox/)**
 
 <p align="center">
   <img src="images/block-sandbox.gif" alt="Flying past a mountain temple and a giant treehouse made of blocks, then a cabin with its materials list, AI Eyes marking two mistakes in red, a temple rising layer by layer, and lanterns at night" width="560">
