@@ -6,6 +6,8 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 **I'm looking for junior cyber security and AI/ML roles.**
 
+📫 [tbridger11ongithub@gmail.com](mailto:tbridger11ongithub@gmail.com) · 💙 [Sponsor my work](https://github.com/sponsors/tbridger11)
+
 ## Projects
 
 ### [MiniGrid Generalisation](https://github.com/tbridger11/uni-projects/tree/main/comp1818-minigrid)
@@ -68,6 +70,7 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 - Snip the materials list from a YouTube tutorial and Chest Reader fills in the farm list, so there's no pausing to copy it down
 - Tick things off or count them up as you gather them
 - Overlays move out of each other's way when you drag them
+- **New:** a play time timer that appears when you open any game, not just Minecraft, and shows how long it's been open
 
 `Lua` `C#` `Rainmeter`
 
@@ -75,7 +78,5 @@ Hi, I'm Toby, a final-year Computer Science student at the University of Greenwi
 
 - **Languages:** Python, Lua, C#, PowerShell
 - **AI and machine learning:** Stable-Baselines3, Gymnasium, Optuna, OpenCV
-
-💙 Like my work? [Support me on GitHub Sponsors](https://github.com/sponsors/tbridger11).
 
 <p align="center"><sub>Smaller experiments live in <a href="https://github.com/tbridger11/misc">misc</a>.</sub></p>
